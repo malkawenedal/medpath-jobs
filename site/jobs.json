@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:14:31+00:00",
+  "generated_at": "2026-11-29T21:41:42+00:00",
   "jobs": [
     {
       "id": "precisionmedicinegroup:6211882004",
@@ -4556,17 +4556,6 @@
       "source": "Greenhouse public job board"
     },
     {
-      "id": "caredxinc:4434009009",
-      "company": "CareDx",
-      "title": "Sr. Director, Pharma Partnerships",
-      "location": "Remote or Brisbane, CA",
-      "url": "https://job-boards.greenhouse.io/caredxinc/jobs/4434009009",
-      "description": "&nbsp; CareDx is a leading precision medicine diagnostics company advancing care in transplant, specialty oncology, and cell therapy. Through our innovative portfolio of molecular diagnostics, digital health solutions, AI-powered data and analytics, and patient support services, we partner with healthcare providers, patients, and biopharma organizations to help inform clinical decision-making and improve patient outcomes. At CareDx, every employee has the opportunity to contribute to innovations that help transform patient care and improve lives. The Senior Director Pharma Partnerships role is responsible for developing and executing CareDx's biopharma partnership strategy across its oncology and transplant diagnostics businesses. This leader will identify, develop, negotiate, and expand strategic relationships with pharmaceutical and biotechnology companies seeking biomarker and data generation solutions. This role serves as CareDx's senior commercial leader for biopharma partnerships and will be responsible for building a sustainable growth engine for pharma partnering, including strategic account development, opportunity creation, pipeline generation, and external relationship expansion. The Senior Director will work closely with executive leadership to shape the long-term vision, strategy, and operating model for CareDx's Pharma Partnerships organization while driving measurable partnership revenue and strategic value creation. This highly visible role requires scientific and commercial acumen, executive relationship management, and demonstrated success closing complex biopharma partnerships. The successful candidate will be expected to create new partnership opportun",
-      "updated": "2026-11-11",
-      "first_seen_at": "2026-10-28T16:06:27+00:00",
-      "source": "Greenhouse public job board"
-    },
-    {
       "id": "amaehealth:4469131009",
       "company": "Amae Health",
       "title": "Mental Health Therapist",
@@ -6617,7 +6606,7 @@
     "configured": 39,
     "successful": 38,
     "failed": 1,
-    "matches": 601
+    "matches": 600
   },
   "feed_status": [
     {
@@ -6695,8 +6684,8 @@
     {
       "company": "CareDx",
       "ok": true,
-      "total": 61,
-      "matched": 49
+      "total": 60,
+      "matched": 48
     },
     {
       "company": "Judi Health (Capital Rx)",
@@ -6802,7 +6791,7 @@
     {
       "company": "Eating Recovery Center / Pathlight",
       "ok": true,
-      "total": 106,
+      "total": 110,
       "matched": 13
     },
     {
