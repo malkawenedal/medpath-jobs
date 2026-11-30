@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:41:42+00:00",
+  "generated_at": "2026-11-30T11:28:43+00:00",
   "jobs": [
     {
       "id": "precisionmedicinegroup:6211882004",
@@ -1124,22 +1124,22 @@
       "source": "Greenhouse public job board"
     },
     {
-      "id": "natera:6188125004",
+      "id": "natera:6187349004",
       "company": "Natera",
       "title": "Senior Biostatistician (Oncology Clinical Studies)",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6188125004",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6187349004",
       "description": "This is an exciting opportunity for a Senior Biostatistician to support the adoption of Natera’s oncology portfolio of innovative molecular diagnostic tests. You will contribute to the design, analysis, and reporting of oncology clinical trials while working closely with senior team members. You will assist in developing appropriate study designs and help generate insights that support the broader oncology portfolio. The ideal candidate brings deep statistical expertise, strong scientific communication skills, and experience with applied statistics in a fast-paced, collaborative environment. PRIMARY RESPONSIBILITIES:&nbsp; Study Design and Statistical Strategy: Support the statistical design for oncology clinical utility studies. Provide technical expertise in complex study design methodologies and data analyses. With guidance, propose and justify efficient study designs tailored to complex oncology use cases. Cross-Functional Collaboration: Serve as study statistician for multiple studies. Collaborate with clinical, medical, and translational partners to influence study planning, development, and execution. Documentation and Reporting: Author and review high-quality statistical deliverables, including statistical analysis plans (SAPs), and reports (TLFs, CSRs, publications) for cross-functional collaborators and stakeholders. Innovation and Improvement: Recommend and apply novel statistical approaches where appropriate. Support continuous improvement of departmental processes, tools, and templates to enhance team efficiency and knowledge.&nbsp; Collaborate on manuscripts for publications. QUALIFICATIONS:&nbsp; Advanced degree in Biostatistics, Statistics, or a related qu",
       "updated": "2026-11-20",
       "first_seen_at": "2026-11-16T23:21:47+00:00",
       "source": "Greenhouse public job board"
     },
     {
-      "id": "natera:6187349004",
+      "id": "natera:6188125004",
       "company": "Natera",
       "title": "Senior Biostatistician (Oncology Clinical Studies)",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6187349004",
+      "location": "San Carlos, CA",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6188125004",
       "description": "This is an exciting opportunity for a Senior Biostatistician to support the adoption of Natera’s oncology portfolio of innovative molecular diagnostic tests. You will contribute to the design, analysis, and reporting of oncology clinical trials while working closely with senior team members. You will assist in developing appropriate study designs and help generate insights that support the broader oncology portfolio. The ideal candidate brings deep statistical expertise, strong scientific communication skills, and experience with applied statistics in a fast-paced, collaborative environment. PRIMARY RESPONSIBILITIES:&nbsp; Study Design and Statistical Strategy: Support the statistical design for oncology clinical utility studies. Provide technical expertise in complex study design methodologies and data analyses. With guidance, propose and justify efficient study designs tailored to complex oncology use cases. Cross-Functional Collaboration: Serve as study statistician for multiple studies. Collaborate with clinical, medical, and translational partners to influence study planning, development, and execution. Documentation and Reporting: Author and review high-quality statistical deliverables, including statistical analysis plans (SAPs), and reports (TLFs, CSRs, publications) for cross-functional collaborators and stakeholders. Innovation and Improvement: Recommend and apply novel statistical approaches where appropriate. Support continuous improvement of departmental processes, tools, and templates to enhance team efficiency and knowledge.&nbsp; Collaborate on manuscripts for publications. QUALIFICATIONS:&nbsp; Advanced degree in Biostatistics, Statistics, or a related qu",
       "updated": "2026-11-20",
       "first_seen_at": "2026-11-16T23:21:47+00:00",
@@ -1769,17 +1769,6 @@
       "url": "https://job-boards.greenhouse.io/caredxinc/jobs/4480758009",
       "description": "&nbsp; CareDx is a leading precision medicine diagnostics company advancing care in transplant, specialty oncology, and cell therapy. Through our innovative portfolio of molecular diagnostics, digital health solutions, AI-powered data and analytics, and patient support services, we partner with healthcare providers, patients, and biopharma organizations to help inform clinical decision-making and improve patient outcomes. At CareDx, every employee has the opportunity to contribute to innovations that help transform patient care and improve lives. The Transplant Account Manager (TAM) is responsible for driving adoption and volume growth of the CareDx transplant diagnostics portfolio and ecosystem ( www.caredx.com/products-and-services/transplant-services ). Focusing primarily on abdominal programs in the transplant center and community nephrology account customers, the TAM will coordinate and collaborate with the Community Account Manager (CAM), Solutions Account Manager (SAM), Clinical Liaisons, and Medical Science Liaisons (MSL) to develop and execute account level growth strategies. Successful TAMs are collaborative, agile problem solvers with strategic account management and sales experience, possessing strong communication skills and clinical aptitude, taking a patient centric approach to delivering results. The TAM role reports directly to the Regional Director (RD). Essential Duties &amp; Responsibilities: Strategic Account Management : Develop a deep understanding of account’s needs, objectives, and challenges in order to provide tailored solutions that meet their requirements. Identify new business opportunities within existing accounts to upsell and cross-sell re",
       "updated": "2026-11-25",
-      "first_seen_at": "2026-11-07T08:41:42+00:00",
-      "source": "Greenhouse public job board"
-    },
-    {
-      "id": "natera:6239213004",
-      "company": "Natera",
-      "title": "Senior Product Manager, ClinicalAI Real-World Data (RWD)",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6239213004",
-      "description": "POSITION SUMMARY: Natera's Real-World Data (RWD) ClinicalAI team turns clinical documents into structured data. The team has developed a platform that is now integral to Natera’s key initiatives leveraging RWD.&nbsp; In this role, you will own the experience of the people who work in the platform for their day to day operations. You will also own agentic workflows end to end: translating a stakeholder team's process into reliable, repeatable automation, deciding where AI agents act and where people interact, and making sure the final output is something the team can actually use.&nbsp; This is an individual-contributor PM role: you'll shadow users, dig into the data yourself, write the requirements, and drive changes from idea to rollout, continuously focused on efficiency and innovation for your users. You will partner closely with engineering, software quality, and clinical teams that consume the data. If you like making complex, high-volume workflows simple for expert users, turning AI agents into outputs people trust and act on, and seeing the improvement show up in the numbers, you will enjoy this role. PRIMARY RESPONSIBILITIES: Own the user-experience backlog and priorities for the user-facing application, including case review and editing, document navigation and evidence, work queues, and administrative review, in line with the overall platform roadmap. Increase efficiencies without tradeoffs to&nbsp; accuracy: shadow end users, measure where the time goes, and validate problems before they become backlog commitments. Turn intricate, multi-step review workflows into clear, intuitive interfaces. Own how new AI capabilities appear to end users; define the experience",
-      "updated": "2026-11-23",
       "first_seen_at": "2026-11-07T08:41:42+00:00",
       "source": "Greenhouse public job board"
     },
@@ -3126,6 +3115,17 @@
       "source": "Greenhouse public job board"
     },
     {
+      "id": "foundationriskpartners:5234085007",
+      "company": "Foundation Risk Partners",
+      "title": "Senior Commercial Lines Account Manager",
+      "location": "Valencia, California, United States",
+      "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5234085007",
+      "description": "Foundation Risk Partners , one of the fastest growing insurance brokerage and consulting firms in the US, is adding a Commercial Lines Account Manager to their&nbsp; LBW team in Valencia, CA .&nbsp; Job Summary: The Commercial Lines Account Manager serves as a strategic insurance advisor and primary relationship manager for an assigned book of commercial business. This position is responsible for independently evaluating client risk exposures, analyzing insurance coverage needs, developing insurance program recommendations, and implementing service strategies that align with client objectives.&nbsp;&nbsp; Essential Functions: Serve as the primary insurance advisor and relationship manager for an assigned portfolio of commercial clients, delivering exceptional service and strategic consultative support. Analyze client operations, business objectives, risk exposures, and insurance needs to develop customized coverage recommendations and risk management strategies. Lead client meetings, renewal strategy discussions, coverage reviews, and presentations with minimal supervision. Develop and maintain strong relationships with clients, carriers, vendors, and internal stakeholders to support client retention and growth objectives. Independently review and analyze insurance policies, endorsements, contracts, certificates, and related documents to identify coverage gaps, exposures, and potential risk concerns. Interpret policy provisions and contractual requirements, providing recommendations regarding coverage options, exclusions, limitations, and risk transfer solutions. Design, evaluate, and recommend insurance program structures tailored to client risk profiles, operational nee",
+      "updated": "2026-11-30",
+      "first_seen_at": "2026-10-28T16:06:27+00:00",
+      "source": "Greenhouse public job board"
+    },
+    {
       "id": "precisionmedicinegroup:6208879004",
       "company": "Precision Medicine Group",
       "title": "Account Executive, Healthcare and Pharmaceutical Advertising",
@@ -3676,17 +3676,6 @@
       "source": "Greenhouse public job board"
     },
     {
-      "id": "foundationriskpartners:5234085007",
-      "company": "Foundation Risk Partners",
-      "title": "Senior Commercial Lines Account Manager",
-      "location": "Valencia, California, United States",
-      "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5234085007",
-      "description": "Foundation Risk Partners , one of the fastest growing insurance brokerage and consulting firms in the US, is adding a Commercial Lines Account Manager to their&nbsp; LBW team in Valencia, CA .&nbsp; Job Summary: The Commercial Lines Account Manager serves as a strategic insurance advisor and primary relationship manager for an assigned book of commercial business. This position is responsible for independently evaluating client risk exposures, analyzing insurance coverage needs, developing insurance program recommendations, and implementing service strategies that align with client objectives.&nbsp;&nbsp; Essential Functions: Serve as the primary insurance advisor and relationship manager for an assigned portfolio of commercial clients, delivering exceptional service and strategic consultative support. Analyze client operations, business objectives, risk exposures, and insurance needs to develop customized coverage recommendations and risk management strategies. Lead client meetings, renewal strategy discussions, coverage reviews, and presentations with minimal supervision. Develop and maintain strong relationships with clients, carriers, vendors, and internal stakeholders to support client retention and growth objectives. Independently review and analyze insurance policies, endorsements, contracts, certificates, and related documents to identify coverage gaps, exposures, and potential risk concerns. Interpret policy provisions and contractual requirements, providing recommendations regarding coverage options, exclusions, limitations, and risk transfer solutions. Design, evaluate, and recommend insurance program structures tailored to client risk profiles, operational nee",
-      "updated": "2026-11-24",
-      "first_seen_at": "2026-10-28T16:06:27+00:00",
-      "source": "Greenhouse public job board"
-    },
-    {
       "id": "ceribell:6175255004",
       "company": "Ceribell",
       "title": "Medical Director - Critical Care",
@@ -4039,22 +4028,22 @@
       "source": "Greenhouse public job board"
     },
     {
-      "id": "natera:6128918004",
+      "id": "natera:5985669004",
       "company": "Natera",
       "title": "Manager, Clinical Laboratory",
       "location": "Austin, TX",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6128918004",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/5985669004",
       "description": "POSITION SUMMARY: The Manager, Clinical Lab is a key leader in Natera’s lab operations who oversees and directs the development, planning, implementation and maintenance of manufacturing methods, processes and operations for new or existing products and technologies.&nbsp; The Manager works closely with groups to ensure strict compliance with good manufacturing practices and CLIA/CAP guidelines at all times.&nbsp; Ensures the effective use of materials, equipment and employees in producing quality products.&nbsp; Monitor and control staffing / labor, capital expenditures, and manufacturing performance.&nbsp; Develops budget and monitors expenditures.&nbsp; Formulates and recommends manufacturing policies, procedures and programs.&nbsp; Selects, develops and evaluates line-management to ensure the efficient operation of the function. &nbsp; PRIMARY RESPONSIBILITIES: Under the direction of Senior lab leadership, and in close collaboration with other Laboratory leadership, this individual provides operational and strategic leadership to laboratory products assigned to the individual. Generates and routinely provides executive-level production/departmental summaries. Monitors workflow and ensures production goals and deadlines are met (e.g. TAT, SLA) Engages in future planning and scales employees and equipment appropriately Gathers and monitors metrics on production deadlines, efficiency, scrap waste, and error rates Monitors the quality control/assurance programs, test results, and equipment (if applicable) Uses metrics in decision-making and to drive changes across the team (e.g. cost reduction, quality improvement) Manages sufficient headcount levels to meet production go",
       "updated": "2026-11-20",
       "first_seen_at": "2026-10-28T16:06:27+00:00",
       "source": "Greenhouse public job board"
     },
     {
-      "id": "natera:5985669004",
+      "id": "natera:6128918004",
       "company": "Natera",
       "title": "Manager, Clinical Laboratory",
       "location": "Austin, TX",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/5985669004",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6128918004",
       "description": "POSITION SUMMARY: The Manager, Clinical Lab is a key leader in Natera’s lab operations who oversees and directs the development, planning, implementation and maintenance of manufacturing methods, processes and operations for new or existing products and technologies.&nbsp; The Manager works closely with groups to ensure strict compliance with good manufacturing practices and CLIA/CAP guidelines at all times.&nbsp; Ensures the effective use of materials, equipment and employees in producing quality products.&nbsp; Monitor and control staffing / labor, capital expenditures, and manufacturing performance.&nbsp; Develops budget and monitors expenditures.&nbsp; Formulates and recommends manufacturing policies, procedures and programs.&nbsp; Selects, develops and evaluates line-management to ensure the efficient operation of the function. &nbsp; PRIMARY RESPONSIBILITIES: Under the direction of Senior lab leadership, and in close collaboration with other Laboratory leadership, this individual provides operational and strategic leadership to laboratory products assigned to the individual. Generates and routinely provides executive-level production/departmental summaries. Monitors workflow and ensures production goals and deadlines are met (e.g. TAT, SLA) Engages in future planning and scales employees and equipment appropriately Gathers and monitors metrics on production deadlines, efficiency, scrap waste, and error rates Monitors the quality control/assurance programs, test results, and equipment (if applicable) Uses metrics in decision-making and to drive changes across the team (e.g. cost reduction, quality improvement) Manages sufficient headcount levels to meet production go",
       "updated": "2026-11-20",
       "first_seen_at": "2026-10-28T16:06:27+00:00",
@@ -6606,7 +6595,7 @@
     "configured": 39,
     "successful": 38,
     "failed": 1,
-    "matches": 600
+    "matches": 599
   },
   "feed_status": [
     {
@@ -6672,8 +6661,8 @@
     {
       "company": "Natera",
       "ok": true,
-      "total": 218,
-      "matched": 87
+      "total": 217,
+      "matched": 86
     },
     {
       "company": "IVX Health",
