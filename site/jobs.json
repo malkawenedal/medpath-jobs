@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:23:37+00:00",
+  "generated_at": "2026-12-17T08:20:42+00:00",
   "jobs": [
     {
       "id": "tactilemedical:4538396009",
@@ -206,17 +206,6 @@
       "location": "TX-The Woodlands",
       "url": "https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4554874009",
       "description": "Who We Are &nbsp; We’re changing lives, and we’re hiring people who want to do the same.&nbsp; ERC Pathlight treats eating disorders, mood, anxiety, and trauma-related conditions with evidence-based, compassionate care. We meet patients where they are, through locations nationwide and extensive virtual programming, and help them build recovery that lasts.&nbsp; Founded in 2008 by psychiatrists and psychologists, we’ve helped 35,000+ people start their recovery. The need for quality mental health care keeps growing, and we’re looking for people who want to meet it.&nbsp; Why Join Us &nbsp; Your work matters. You matter.&nbsp; You’ll work alongside passionate clinicians, dedicated support staff, and leaders who do right by our patients, every time. If you’re driven by purpose and ready to transform mental health care, you belong here.&nbsp; What you’ll be doing: Schedule: Monday - Friday, 9:00 AM - 5:00 PM some flexibility needed&nbsp; The Clinical Manager supervises counseling staff, provides leadership for the clinical team and provides counseling and services to patients. Essential duties and responsibilities: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Provides leadership for counseling services, including defining and refining the counseling service model and strategy, supervising and managing staff, identifying and coordinating with community resources as appropriate, and tracking and monitoring service implementation to ensure high-quality, relevant, patient-centered service delivery aligned with mission and goals Provides leadership of clinical team to maximize coordination and collaboration among staff, troubleshoot challenges, and identify and implement new services stra",
-      "updated": "2026-12-15",
-      "first_seen_at": "2026-12-16T03:41:06+00:00",
-      "source": "Greenhouse public job board"
-    },
-    {
-      "id": "bythebayhealth:5511016008",
-      "company": "By the Bay Health",
-      "title": "Accounts Receivable Coordinator",
-      "location": "Larkspur ",
-      "url": "https://job-boards.greenhouse.io/bythebayhealth/jobs/5511016008",
-      "description": "By The Bay Health, a non-profit established in 1975, set the standard for hospice in the U.S. by emphasizing the role of the patient in making important medical decisions. Our spectrum of home-based services now includes Skilled Home Health Care, Palliative Care, Adult Hospice Care and Pediatric Care. Our team approach strives to address practical, social, emotional and spiritual aspects of care, with the goal to maximize quality of life for our patients, caregivers and families. This full-time position offers competitive pay, generous benefits and a supportive work environment. The Accounts Receivable Coordinator is responsible for performing authorization and eligibility checks for all admitting hospice patients consistent with organization policies and procedures and applicable laws and regulations. The will act as the main liaison for Medicare billing and assist with all other pay sources handling requests for information in order for hospice to receive payment. They will perform billing/collection for special programs (Bereavement and Palliative Care) and assist with general AR functions as required. Schedule: Monday - Friday; 8:30am - 5:00pm Location: Onsite; Larkspur, CA By the Bay Health follows all CDPH vaccine requirements for healthcare personnel. Essential Duties &amp; Responsibilities include&nbsp; (but are not limited to): Gather, verify and document all patient information in preparation for admission to Hospice including eligibility and benefits, insurance ID numbers, patient address and phone number, insurance company address and phone number. Verify all information entered into the electronic medical record to accuracy including pay source, physician inf",
       "updated": "2026-12-15",
       "first_seen_at": "2026-12-16T03:41:06+00:00",
       "source": "Greenhouse public job board"
@@ -6199,7 +6188,7 @@
     "configured": 39,
     "successful": 38,
     "failed": 1,
-    "matches": 563
+    "matches": 562
   },
   "feed_status": [
     {
@@ -6354,7 +6343,7 @@
     {
       "company": "ClinChoice",
       "ok": true,
-      "total": 64,
+      "total": 65,
       "matched": 30
     },
     {
@@ -6408,8 +6397,8 @@
     {
       "company": "By the Bay Health",
       "ok": true,
-      "total": 31,
-      "matched": 6
+      "total": 32,
+      "matched": 5
     },
     {
       "company": "Springboard",
