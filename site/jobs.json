@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-19T14:02:50+00:00",
+  "generated_at": "2026-12-19T18:19:30+00:00",
   "jobs": [
+    {
+      "id": "ivxhealth:4559932009",
+      "company": "IVX Health",
+      "title": "Business Development Manager",
+      "location": "Yonkers, New York, United States",
+      "url": "https://job-boards.greenhouse.io/ivxhealth/jobs/4559932009",
+      "description": "Business Development Manager Location: Yonkers, NY | Type: Full-time | Schedule: Monday–Friday Regular in-person territory coverage required; proximity to territory (approximately 20-minute commute) strongly preferred. Help Expand Access to Better Infusion Care At IVX Health, we're transforming the way infusion and injection therapy is delivered for patients living with chronic conditions such as Rheumatoid Arthritis, Crohn's Disease, and Multiple Sclerosis. We're looking for a relationship-driven Business Development Manager to build provider partnerships, grow referral volume, and expand access to IVX Health services. What You'll Do Grow and Manage Your Territory Own and strategically manage a defined territory, prioritizing referral sources and opportunities that drive patient access and referral growth. Develop new provider relationships while expanding existing accounts across key specialties. Execute a territory plan that includes provider outreach, account management, and market development activities. Build Provider Partnerships Establish trusted relationships with physicians, advanced practice providers, nurses, practice administrators, and referral coordinators. Serve as a key liaison between referral sources and IVX operational teams to support referral coordination, patient onboarding, and ongoing communication. Collaborate with industry partners and pharmaceutical representatives in accordance with company policies and healthcare regulations. Expand Market Presence Represent IVX Health at networking events, community programs, and industry meetings. Partner with marketing and internal teams to support provider education and awareness initiatives. Track Perfor",
+      "updated": "2026-12-19",
+      "first_seen_at": "2026-12-19T18:19:30+00:00",
+      "source": "Greenhouse public job board"
+    },
     {
       "id": "tactilemedical:4553716009",
       "company": "Tactile Medical",
@@ -6188,7 +6199,7 @@
     "configured": 39,
     "successful": 38,
     "failed": 1,
-    "matches": 562
+    "matches": 563
   },
   "feed_status": [
     {
@@ -6260,13 +6271,13 @@
     {
       "company": "IVX Health",
       "ok": true,
-      "total": 66,
-      "matched": 7
+      "total": 67,
+      "matched": 8
     },
     {
       "company": "CareDx",
       "ok": true,
-      "total": 55,
+      "total": 56,
       "matched": 39
     },
     {
