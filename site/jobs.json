@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:06:52+00:00",
+  "generated_at": "2026-12-25T08:55:05+00:00",
   "jobs": [
     {
       "id": "aoti:4567758009",
@@ -74,17 +74,6 @@
       "location": "Watertown, MA",
       "url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4555952009",
       "description": "&nbsp; Join Us in Shaping the Future of Clinical Research&nbsp; Adams Clinical is a leading clinical trial site network committed to accelerating the development of life-changing medicines. Our mission is simple: deliver uncompromising data quality, safety, and diverse enrollment to advance healthcare. Our vision is to set the gold standard for clinical trial excellence. We believe our people make the difference. Guided by our core values—Scientific Rigor, Operational Excellence, Commitment to Sponsors and Participants, and Authentic Collaboration—we create an environment where meaningful work drives meaningful change. At Adams Clinical, you’ll find: A culture of respect, transparency, and continuous improvement Opportunities for professional growth and learning A team dedicated to improving lives through innovation and integrity If you’re passionate about making an impact in clinical research and want to be part of a collaborative, mission-driven organization, we’d love to have you on our team. Job &nbsp; Role &nbsp; Adams Clinical is a rapidly growing research site network specializing in late-phase industry-sponsored trials of novel treatments for psychiatric and neurological conditions, supporting both inpatient and outpatient studies. &nbsp; We are seeking a full-time Clinical Research Assistant to join our team at our Watertown clinical research site . This role is ideal for entry-level candidates interested in learning clinical research operations, contributing to study execution, and developing foundational skills in patient interaction, data management, and regulatory compliance. &nbsp; The Research Assistant (RA) provides foundational support in the conduct of c",
-      "updated": "2026-12-23",
-      "first_seen_at": "2026-12-24T00:12:49+00:00",
-      "source": "Greenhouse public job board"
-    },
-    {
-      "id": "bythebayhealth:5519774008",
-      "company": "By the Bay Health",
-      "title": "Hospice Clinical Team Manager",
-      "location": "Walnut Creek, California, United States",
-      "url": "https://job-boards.greenhouse.io/bythebayhealth/jobs/5519774008",
-      "description": "By The Bay Health, a non-profit established in 1975, set the standard for hospice in the U.S. by emphasizing the role of the patient in making important medical decisions. Our spectrum of home-based services now includes Skilled Home Health Care, Palliative Care, Adult Hospice Care and Pediatric Care. Our team approach strives to address practical, social, emotional and spiritual aspects of care, with the goal to maximize quality of life for our patients, caregivers and families. &nbsp; Office Location: Walnut Creek, CA Hybrid Schedule: Monday-Friday; 8:30 a.m. – 5:00 p.m. Salary: $140K – $162K annually About the Role Are you a passionate nurse leader committed to advancing excellence in end-of-life care? By the Bay Health is seeking a Clinical Team Manager (RN) to lead, inspire, and develop an interdisciplinary hospice team. In this role, you will oversee clinical and operational performance, champion exceptional patient and family experiences, and foster a collaborative culture where teamwork, professional growth, innovation, and accountability are valued. What You’ll Do Hospice Team Management Serve as a clinical leader and resource, providing day-to-day guidance and support to an interdisciplinary hospice team. Oversee the coordination and delivery of high-quality, patient-centered care. Assess staffing needs, manage caseloads, and align resources to meet patient care needs. Coach, mentor, and develop team members through ongoing education, clinical supervision, and performance management. Participate in the recruitment, hiring, onboarding, and development of clinical staff. Communication &amp; Collaboration Foster a culture of safety, learning, engagement, collaborat",
       "updated": "2026-12-23",
       "first_seen_at": "2026-12-24T00:12:49+00:00",
       "source": "Greenhouse public job board"
@@ -6122,7 +6111,7 @@
     "configured": 39,
     "successful": 38,
     "failed": 1,
-    "matches": 556
+    "matches": 555
   },
   "feed_status": [
     {
@@ -6331,8 +6320,8 @@
     {
       "company": "By the Bay Health",
       "ok": true,
-      "total": 36,
-      "matched": 5
+      "total": 31,
+      "matched": 4
     },
     {
       "company": "Springboard",
